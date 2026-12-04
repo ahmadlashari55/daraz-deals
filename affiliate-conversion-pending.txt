@@ -1,0 +1,49 @@
+DONE — 4 Dec 2026: all 37 links below were converted via adsense.daraz.pk
+Link Convertor and replaced in index.html (card button + ItemList JSON-LD).
+Full converted mapping: affiliate-conversion-done.txt
+Original pending list kept below for reference:
+
+AFFILIATE CONVERSION PENDING — Daraz showroom, new batch added 3 Dec 2026
+These products currently link to PLAIN Daraz product URLs on the showroom.
+Convert each URL with the Daraz affiliate Link Convertor at adsense.daraz.pk
+(sign in as Ahmad Lashari, as on 2 Dec 2026), then replace the plain URL
+in index.html (both the card button AND the ItemList JSON-LD offers.url)
+with the converted s.daraz.pk affiliate link, and push again.
+
+28. 66W USB-A to Type-C Cable, 6A fast charging — Rs. 369 — https://www.daraz.pk/i338334711-s1749364798.html
+29. 240W Type-C to Type-C Cable with foldable phone stand — Rs. 699 — https://www.daraz.pk/i1973258051-s14063116744.html
+30. Type-C OTG Adapter, aluminium frame (USB-C to USB) — Rs. 185 — https://www.daraz.pk/products/type-c-otg-adapter-aluminum-frame-premium-quality-usb-c-to-usb-otg-converter-i1983749035.html
+31. Multifunctional Desktop Metal Mobile/Tablet Holder, 360° — Rs. 339 — https://www.daraz.pk/products/360-i923905720.html
+32. T800 Ultra 2 / T900 / W9 Ultra Smart Watch, BT calling — Rs. 1,148 — https://www.daraz.pk/i1974172678-s14063655386.html
+33. P9 Wireless Bluetooth Headphones with Mic, noise cancelling — Rs. 3,000 — https://www.daraz.pk/products/p9-ios-i491899294.html
+34. S10 Mini Bluetooth Speaker, rechargeable, AUX/TF/USB — Rs. 699 — https://www.daraz.pk/products/s10-mini-bluetooth-speaker-powerful-bass-wireless-portable-high-quality-sound-best-mini-speaker-for-music-i266564116.html
+35. Men's Comfortable Joggers / Sports Sneakers (rubber sole) — Rs. 5,799 — https://www.daraz.pk/i514608666-s2443577783.html
+36. FootForward Ladies Flat Slippers Art. 45, glitter rhinestone — Rs. 599 — https://www.daraz.pk/products/45-i1981804273.html
+37. GENEVA Golden Mesh Dial Watch, gold strap, quartz — Rs. 450 — https://www.daraz.pk/products/-i790818158.html
+38. GENEVA Steel Quartz Watch (steel strap) — Rs. 560 — https://www.daraz.pk/products/-i114016700.html
+39. Shaving Package — Gelleme Foam 150ml + Omega Aftershave + Treet Swift-III Razor (3-in-1 kit) — Rs. 999 — https://www.daraz.pk/i945366422-s14049136572.html
+40. Mini Hair Straightener, portable ceramic flat iron, travel size — Rs. 699 — https://www.daraz.pk/i1951062409-s14013782312.html
+41. Hand Operated Vegetable Chopper (manual food processor) — Rs. 1,000 — https://www.daraz.pk/products/-i739384337.html
+42. Eotia Handy Vegetable Cutter / Chopper, 3-blade / 5-blade — Rs. 1,050 — https://www.daraz.pk/products/5-3-i1947371782.html
+43. Square Frosty Ice Cube Maker Mold Tray — 12 cubes, 1 pc — Rs. 399 — https://www.daraz.pk/products/1-pcs-square-frosty-ice-cube-maker-mold-tray-make-12-cubes-plastic-large-trays-for-making-mould-ice-molds-kitchen-utensils-baking-cooking-tools-gadgets-and-accessories-i470932563.html
+44. Rainbow RGB LED Strip Light 15ft / 4.5m with remote — Rs. 970 — https://www.daraz.pk/products/rainbow-rgb-led-strip-light-15f45-meter-for-room-decor-multi-color-lights-with-remote-water-resistance-fairy-light-for-bedroom-room-decoration-lights-ceiling-gaming-setuplights-for-birthday-tv-backlight-best-quality-in-pakistan-12v-dc-i891659858.html
+45. Green Artificial Hanging Strip Light (2m) — LED Ivy Vine Fairy Lights — Rs. 680 — https://www.daraz.pk/i1973450879-s14063236758.html
+46. Battery Operated LED Artificial Leaves Bail — 10ft fairy lights + 7ft bail — Rs. 399 — https://www.daraz.pk/products/battery-operated-led-artificial-leaves-bail-10-ft-fairy-lights-and-7-ft-bail-green-i268995606-s1483138604.html
+47. Grass Wall Sticker — 3D Artificial Plant Wall Art — Rs. 420 — https://www.daraz.pk/products/3d-diy-i457881311.html
+48. Non-Adhesive Shelf Paper Drawer Liner (dot pattern, waterproof) — Rs. 499 — https://www.daraz.pk/products/non-adhesive-shelf-paper-drawer-liner-lovely-dot-pattern-non-slip-waterproof-kitchen-shelf-lining-paper-roll-for-drawer-table-kitchen-cabinets-pantry-i274347527.html
+49. Unicorn Cute Diary for Girls — fluffy fur, with gel pen — Rs. 689 — https://www.daraz.pk/products/unicorn-cute-diary-for-girls-fluffy-fur-with-gel-pen-notebook-with-lined-paper-autograph-diary-writing-pad-school-items-for-girls-school-stationery-set-for-kids-i606396765-s3900513401.html
+50. PIANO Hi-Lighter Marker Pen (neon, 4 colours) — Rs. 99 — https://www.daraz.pk/products/4-i1984967327.html
+51. Sticky Post Flags / Index Tabs — pack of 4 pads, 200 sheets — Rs. 194 — https://www.daraz.pk/products/sticky-post-flags-notes-flags-index-tabs-writable-labels-page-marker-bookmarks-text-highlighter-strips-assorted-bright-colors-stick-on-note-pack-of-4-pads-200-sheets-3in-x-3in-76mm-x-76mm-randowm-colors-i414506287.html
+52. Cute Rainbow Fish Highlighters — set of 6 — Rs. 495 — https://www.daraz.pk/products/cute-rainbow-adorable-fish-highlighters-markers-set-of-6-i433823679.html
+53. Universal Waterproof Motorcycle Cover 70/125 — Rs. 699 — https://www.daraz.pk/i403677221-s1946680229.html
+54. Air Mini Humidifier — Colourful Egg, USB, aroma diffuser (room/car/office) — Rs. 540 — https://www.daraz.pk/products/air-mini-humidifier-for-room-car-office-colorful-egg-mini-humidifier-usb-desktop-humidifier-aroma-diffuser-mini-diffuser-for-air-freshener-portable-humidifier-with-fragrance-for-bedroom-i888128305.html
+55. Purrfect Feast Pet Shampoo (Cat & Dog) 120ml — Rs. 167 — https://www.daraz.pk/products/purrfect-feast-pet-shampoo-cat-dog-120ml-i944495336.html
+56. Pet Nosh Cat Food 400g (free collar) — Rs. 699 — https://www.daraz.pk/products/400-i648129508-s3023179704.html
+57. Adjustable Collar & Leash — Rainbow Nylon, with bell (cat/puppy) — Rs. 389 — https://www.daraz.pk/products/1pc-adjustable-collar-and-leash-rainbow-nylon-pet-cat-puppy-dog-lead-daily-training-walking-outdoor-leashes-with-bell-i547874805.html
+58. Automatic Rolling Ball Interactive Cat Toy (rechargeable) — Rs. 899 — https://www.daraz.pk/i932010333-s3988143986.html
+59. Rocket Building Blocks Toy (33 pcs) — Rs. 399 — https://www.daraz.pk/products/rocket-building-blocks-toy-educational-and-learning-block-toys-set-for-kids-i365721918.html
+60. VDM Educational Building Blocks for Kids — Rs. 189 — https://www.daraz.pk/products/vdm-i367170937-s1822408990.html
+61. Baby Star Rattle Set Toy for Newborn Baby — Rs. 399 — https://www.daraz.pk/products/-i268617439.html
+62. Maroon & Green Mixcolour Jewellery Set (crystal earrings + choker) — Rs. 699 — https://www.daraz.pk/products/maroon-and-green-mixcolour-jewellery-set-of-multi-colour-crystal-earrings-and-chowker-for-girls-and-womes-for-wedding-party-and-eid-i423872075.html
+63. Pack of 6 Micro Fiber Cleaning Dusting Cloth (home/car) — Rs. 329 — https://www.daraz.pk/products/pack-of-6-micro-fiber-cleaning-dusting-cloth-for-home-car-i1963975335.html
+64. Micro Fibre Cleaner Cloth for Glasses/Phones/Tablets — pack of 10 — Rs. 249 — https://www.daraz.pk/products/micro-fibre-cleaner-cloth-for-glasses-phones-tablets-pack-of-10-i130742378.html
