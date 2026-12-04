@@ -1,10 +1,10 @@
 # Ahmad's Deals — Daraz Finds in Pakistan
 
-A free GitHub Pages showroom with 27 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
+A free GitHub Pages showroom with 64 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
 
 **Live site:** https://ahmadlashari55.github.io/daraz-deals/
 
-## Products (first 18 checked 29 Nov 2026, new 9 checked 2 Dec 2026)
+## Products (first 18 checked 29 Nov 2026, 9 more checked 2 Dec 2026, 37 more checked 3 Dec 2026)
 
 1. M10 / M04 TWS Wireless Bluetooth Earbuds V5.0 — Rs. 632, 4.7/5, 2,156 ratings
 2. Electric Kettle, Stainless Steel, 2.0 Ltr, 1500W — Rs. 1,088, 4.8/5, 465 ratings, 42 sold shown
@@ -35,15 +35,53 @@ A free GitHub Pages showroom with 27 hand-checked Daraz products — best Daraz 
 26. Baby Diaper Caddy Organizer — Rs. 277, 4.7/5, 143 ratings
 27. Fashion PU Leather Underarm Shoulder Bag for Women — Rs. 420, 4.8/5, 3,993 ratings
 
-Prices, ratings and delivery charges were checked on Daraz on 29 Nov and 2 Dec 2026 and can change.
+28. 66W USB-A to Type-C Cable, 6A fast charging — Rs. 369
+29. 240W Type-C to Type-C Cable with foldable phone stand — Rs. 699
+30. Type-C OTG Adapter, aluminium frame (USB-C to USB) — Rs. 185, 5.0/5, 1 ratings
+31. Multifunctional Desktop Metal Mobile/Tablet Holder, 360° — Rs. 339
+32. T800 Ultra 2 / T900 / W9 Ultra Smart Watch, BT calling — Rs. 1,148
+33. P9 Wireless Bluetooth Headphones with Mic, noise cancelling — Rs. 3,000
+34. S10 Mini Bluetooth Speaker, rechargeable, AUX/TF/USB — Rs. 699, 4.2/5, 5 ratings
+35. Men's Comfortable Joggers / Sports Sneakers (rubber sole) — Rs. 5,799
+36. FootForward Ladies Flat Slippers Art. 45, glitter rhinestone — Rs. 599
+37. GENEVA Golden Mesh Dial Watch, gold strap, quartz — Rs. 450
+38. GENEVA Steel Quartz Watch (steel strap) — Rs. 560, 3.2/5, 3 ratings
+39. Shaving Package — Gelleme Foam 150ml + Omega Aftershave + Treet Swift-III Razor (3-in-1 kit) — Rs. 999
+40. Mini Hair Straightener, portable ceramic flat iron, travel size — Rs. 699
+41. Hand Operated Vegetable Chopper (manual food processor) — Rs. 1,000, 5.0/5, 1 ratings
+42. Eotia Handy Vegetable Cutter / Chopper, 3-blade / 5-blade — Rs. 1,050
+43. Square Frosty Ice Cube Maker Mold Tray — 12 cubes, 1 pc — Rs. 399, 5.0/5, 1 ratings
+44. Rainbow RGB LED Strip Light 15ft / 4.5m with remote — Rs. 970, 4.8/5, 180 ratings
+45. Green Artificial Hanging Strip Light (2m) — LED Ivy Vine Fairy Lights — Rs. 680
+46. Battery Operated LED Artificial Leaves Bail — 10ft fairy lights + 7ft bail — Rs. 399, 4.5/5, 215 ratings
+47. Grass Wall Sticker — 3D Artificial Plant Wall Art — Rs. 420, 4.9/5, 233 ratings
+48. Non-Adhesive Shelf Paper Drawer Liner (dot pattern, waterproof) — Rs. 499
+49. Unicorn Cute Diary for Girls — fluffy fur, with gel pen — Rs. 689, 4.8/5, 23 ratings
+50. PIANO Hi-Lighter Marker Pen (neon, 4 colours) — Rs. 99
+51. Sticky Post Flags / Index Tabs — pack of 4 pads, 200 sheets — Rs. 194
+52. Cute Rainbow Fish Highlighters — set of 6 — Rs. 495
+53. Universal Waterproof Motorcycle Cover 70/125 — Rs. 699, 4.6/5, 465 ratings
+54. Air Mini Humidifier — Colourful Egg, USB, aroma diffuser (room/car/office) — Rs. 540
+55. Purrfect Feast Pet Shampoo (Cat & Dog) 120ml — Rs. 167, 4.8/5, 8 ratings
+56. Pet Nosh Cat Food 400g (free collar) — Rs. 699, 4.7/5, 14 ratings
+57. Adjustable Collar & Leash — Rainbow Nylon, with bell (cat/puppy) — Rs. 389
+58. Automatic Rolling Ball Interactive Cat Toy (rechargeable) — Rs. 899, 4.7/5, 172 ratings
+59. Rocket Building Blocks Toy (33 pcs) — Rs. 399, 4.3/5, 13 ratings
+60. VDM Educational Building Blocks for Kids — Rs. 189, 4.4/5, 32 ratings
+61. Baby Star Rattle Set Toy for Newborn Baby — Rs. 399, 4.7/5, 6 ratings
+62. Maroon & Green Mixcolour Jewellery Set (crystal earrings + choker) — Rs. 699, 4.8/5, 18 ratings
+63. Pack of 6 Micro Fiber Cleaning Dusting Cloth (home/car) — Rs. 329, 3.0/5, 2 ratings
+64. Micro Fibre Cleaner Cloth for Glasses/Phones/Tablets — pack of 10 — Rs. 249, 4.4/5, 158 ratings
+
+Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec and 3 Dec 2026 and can change.
 Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold claim is made where it could not be verified.
 
 ## SEO
 
 - Title, meta description and headings target: best Daraz deals in Pakistan, Daraz deals under Rs 1,000, best wireless earbuds on Daraz, Daraz skin care deals.
-- Structured data: ItemList (27 products) + FAQPage.
-- `robots.txt` allows all crawlers and points to `sitemap.xml` (updated 2 Dec 2026).
+- Structured data: ItemList (64 products) + FAQPage.
+- `robots.txt` allows all crawlers and points to `sitemap.xml` (updated 3 Dec 2026).
 
 ## Affiliate disclosure
 
-The "Buy on Daraz" links on the site are affiliate links. If you buy through them, the site owner may earn a small commission at no extra cost to you.
+Most "Buy on Daraz" links on the site are affiliate links. If you buy through them, the site owner may earn a small commission at no extra cost to you. Products added 3 Dec 2026 currently link directly to Daraz while their affiliate links are converted.
