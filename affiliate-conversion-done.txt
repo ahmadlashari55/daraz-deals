@@ -91,3 +91,12 @@ Plain URL -> converted link (6 Dec 2026):
 84. https://www.daraz.pk/products/premium-polo-horse-embroidery-phone-case-1112-131415-13-pro13-pm14-14-pro14-pm1515-pro15-pm16-pro-16-pro16-pm17-air-17-pro17-pm18-pro-18-pm-luxury-cover-polo-cover-for-phone-i1986962691.html -> https://s.daraz.pk/s.2QL4g?cc
 85. https://www.daraz.pk/i1984810680-s14075856105.html -> https://s.daraz.pk/s.2QL4m?cc
 86. https://www.daraz.pk/products/50-i864530832-s3850298612.html -> https://s.daraz.pk/s.2QL4J?cc
+
+Products 87-88 converted 6 Dec 2026 (Daraz Affiliate Link Converter, adsense.daraz.pk; signed in as Ahmad Lashari, Member ID 190252147):
+
+87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,597 — https://s.daraz.pk/s.2QLHk?cc
+88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,799 — https://s.daraz.pk/s.2QLHp?cc
+
+Plain URL -> converted link (6 Dec 2026):
+87. https://www.daraz.pk/products/dt900-ultra-smart-watch-dt900-ultra-watch-with-7-straps-gift-7-in-1-smart-watch-7in1-smart-watch-for-boys-ultra-7-in-1-strap-smart-watch-with-7-straps-smart-watch-7-in-1-smartwatch-ultra-8-watch-i914975804-s3963740394.html -> https://s.daraz.pk/s.2QLHk?cc
+88. https://www.daraz.pk/products/watch-9-max-smart-watch-men-women-series-8-bluetooth-call-nfc-wireless-charging-smartwatch-i458692048-s2172457253.html -> https://s.daraz.pk/s.2QLHp?cc

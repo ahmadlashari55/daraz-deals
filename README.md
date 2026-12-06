@@ -1,6 +1,6 @@
 # Ahmad's Deals — Daraz Finds in Pakistan
 
-A free GitHub Pages showroom with 86 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
+A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
 
 **Live site:** https://ahmadlashari55.github.io/daraz-deals/
 
@@ -96,6 +96,8 @@ A free GitHub Pages showroom with 86 hand-checked Daraz products — best Daraz 
 84. Premium Polo Horse Embroidery Phone Case — iPhone 11–18 — Rs. 559, 5.0/5, 1 ratings
 85. KZDOO Air Skin Case — 0.3mm Ultra-Slim, iPhone 12–18 — Rs. 799, 5.0/5, 1 ratings
 86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 999, 4.5/5, 17 ratings
+87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,597, 4.7/5, 147 ratings
+88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,799, 4.6/5, 1,808 ratings
 
 Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec and 6 Dec 2026 and can change.
 Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold claim is made where it could not be verified.
@@ -103,9 +105,9 @@ Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold 
 ## SEO
 
 - Title, meta description and headings target: best Daraz deals in Pakistan, Daraz deals under Rs 1,000, best wireless earbuds on Daraz, Daraz skin care deals.
-- Structured data: ItemList (86 products) + FAQPage.
+- Structured data: ItemList (88 products) + FAQPage.
 - `robots.txt` allows all crawlers and points to `sitemap.xml` (updated 6 Dec 2026).
 
 ## Affiliate disclosure
 
-All 86 "Buy on Daraz" links on the site are affiliate links (64 converted 4 Dec 2026, 22 converted 6 Dec 2026). If you buy through them, the site owner may earn a small commission at no extra cost to you.
+All 88 "Buy on Daraz" links on the site are affiliate links (64 converted 4 Dec 2026, 24 converted 6 Dec 2026). If you buy through them, the site owner may earn a small commission at no extra cost to you.

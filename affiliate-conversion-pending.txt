@@ -1,24 +1,8 @@
-AFFILIATE CONVERSION DONE — Daraz showroom, second batch added 6 Dec 2026 (products 69-86)
-All 18 products (69-86) converted 6 Dec 2026 via adsense.daraz.pk Link Convertor (Ahmad Lashari, Member ID 190252147).
-Each converted link appears twice in index.html (card button + ItemList JSON-LD offers.url) and twice in the matching category page.
-Disclosure lines updated to "All 86 links are affiliate links" (6 Dec 2026) in index.html, about.html, terms.html, README.md and the touched category pages.
-See affiliate-conversion-done.txt for the full list of converted links.
+AFFILIATE CONVERSION DONE — Daraz showroom, third batch added 6 Dec 2026 (products 87-88)
+All 88 showroom links are now affiliate links (64 converted 4 Dec 2026, 24 converted 6 Dec 2026).
+No links pending conversion.
 
-69. GT7 Pro Smartwatch 2026 Edition — Bluetooth Calling, Full Metal Body — Rs. 1,744 — https://s.daraz.pk/s.2QL3L?cc
-70. MT Smart Watch T900 — Ultra Big Screen, 2.09-inch Display — Rs. 1,750 — https://s.daraz.pk/s.2QLeZ?cc
-71. 24-in-1 Precision Screwdriver Set — Magnetic Tips, 360° Rotating Cap — Rs. 575 — https://s.daraz.pk/s.2QLeX?cc
-72. Car Headrest Pillows (Pack of 2, ZEXT) — Velvet Neck-Rest Pillows — Rs. 625 — https://s.daraz.pk/s.2QLe5?cc
-73. Best-Quality 4mm Yoga Mat — Non-Slip Exercise Mat — Rs. 649 — https://s.daraz.pk/s.2QLeO?cc
-74. Beddy's Studio Soft Velvet Kids Prayer Mat (Janamaz) — 40 × 60 cm — Rs. 349 — https://s.daraz.pk/s.2QLeL?cc
-75. 24-inch 3D Wooden Wall Clock — DIY Design, Quartz — Rs. 245 — https://s.daraz.pk/s.2QLev?cc
-76. Mini Handheld Fan — Rechargeable, USB, Adjustable Speed — Rs. 999 — https://s.daraz.pk/s.2QLVa?cc
-77. 800W Ceramic Space Heater — 2 Power Levels, Knob Switch — Rs. 2,699 — https://s.daraz.pk/s.2QLVV?cc
-78. Samsung 25W PD USB-C Fast Charger Adapter — Master Copy — Rs. 550 — https://s.daraz.pk/s.2QLVT?cc
-79. Samsung 25W Fast Charger with Type-C Cable — PD Wall Adapter — Rs. 499 — https://s.daraz.pk/s.2QLV9?cc
-80. ZORO 25W Super Fast Wall Charger — Dual-Port USB-A + USB-C — Rs. 899 — https://s.daraz.pk/s.2QLVK?cc
-81. Coffee Beater — Electric Milk Frother, Battery Operated — Rs. 319 — https://s.daraz.pk/s.2QLVE?cc
-82. Electric Milk Frother — Coffee Beater, Type-C Rechargeable, 3 Speed — Rs. 499 — https://s.daraz.pk/s.2QLVA?cc
-83. Coffee Beater — Electric Whisk Mixer, Milk Frother (AshMart) — Rs. 449 — https://s.daraz.pk/s.2QL4X?cc
-84. Premium Polo Horse Embroidery Phone Case — iPhone 11–18 — Rs. 559 — https://s.daraz.pk/s.2QL4g?cc
-85. KZDOO Air Skin Case — 0.3mm Ultra-Slim, iPhone 12–18 — Rs. 799 — https://s.daraz.pk/s.2QL4m?cc
-86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 999 — https://s.daraz.pk/s.2QL4J?cc
+87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,597 — https://s.daraz.pk/s.2QLHk?cc
+88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,799 — https://s.daraz.pk/s.2QLHp?cc
+
+Full plain -> converted mapping: see affiliate-conversion-done.txt (products 87-88 section).
