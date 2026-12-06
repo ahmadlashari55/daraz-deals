@@ -39,3 +39,15 @@ Each affiliate link appears twice in index.html (card button + ItemList JSON-LD 
 62. Maroon & Green Mixcolour Jewellery Set (crystal earrings + choker) — Rs. 699 — https://s.daraz.pk/s.2jg08?cc
 63. Pack of 6 Micro Fiber Cleaning Dusting Cloth (home/car) — Rs. 329 — https://s.daraz.pk/s.2jg0j?cc
 64. Micro Fibre Cleaner Cloth for Glasses/Phones/Tablets — pack of 10 — Rs. 249 — https://s.daraz.pk/s.2jg09?cc
+
+--- 6 Dec 2026 — 4 more products (65-68) converted via adsense.daraz.pk Link Convertor (Ahmad Lashari, Member ID 190252147) ---
+65. Manual Chopper 900ML — 5 Blades, Speedy Hand Food Processor — Rs. 760 — https://s.daraz.pk/s.2Q9PR?cc
+66. Triangle / Square Hanging Light — Cube Pendant Lamp — Rs. 850 — https://s.daraz.pk/s.2Q9PL?cc
+67. WANTER 13 Pcs Makeup Brushes Set — Rs. 329 — https://s.daraz.pk/s.2Q9PI?cc
+68. Men's Leather Wallet — Multicolour PU Leather — Rs. 494 — https://s.daraz.pk/s.2Q9Pv?cc
+
+Plain URL -> converted link (6 Dec 2026):
+65. https://www.daraz.pk/products/5-900-i500662150-s3932934826.html -> https://s.daraz.pk/s.2Q9PR?cc
+66. https://www.daraz.pk/products/tv-led-led-i489935265.html -> https://s.daraz.pk/s.2Q9PL?cc
+67. https://www.daraz.pk/products/wanter-13-pcs-makeup-brushes-set-soft-hair-loose-powder-eyeshadow-concealer-contour-eyeliner-brush-foundation-makeup-brush-beauty-cosmetic-tools-i429819792-s2046723240.html -> https://s.daraz.pk/s.2Q9PI?cc
+68. https://www.daraz.pk/products/best-leather-wallet-for-men-stylish-leather-purse-for-men-i486775131-s3932348365.html -> https://s.daraz.pk/s.2Q9Pv?cc (code ends lowercase v)

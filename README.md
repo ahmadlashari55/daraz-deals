@@ -1,10 +1,10 @@
 # Ahmad's Deals — Daraz Finds in Pakistan
 
-A free GitHub Pages showroom with 64 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
+A free GitHub Pages showroom with 68 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
 
 **Live site:** https://ahmadlashari55.github.io/daraz-deals/
 
-## Products (first 18 checked 29 Nov 2026, 9 more checked 2 Dec 2026, 37 more checked 3 Dec 2026)
+## Products (first 18 checked 29 Nov 2026, 9 more checked 2 Dec 2026, 37 more checked 3 Dec 2026, 4 more checked 6 Dec 2026)
 
 1. M10 / M04 TWS Wireless Bluetooth Earbuds V5.0 — Rs. 632, 4.7/5, 2,156 ratings
 2. Electric Kettle, Stainless Steel, 2.0 Ltr, 1500W — Rs. 1,088, 4.8/5, 465 ratings, 42 sold shown
@@ -73,15 +73,20 @@ A free GitHub Pages showroom with 64 hand-checked Daraz products — best Daraz 
 63. Pack of 6 Micro Fiber Cleaning Dusting Cloth (home/car) — Rs. 329, 3.0/5, 2 ratings
 64. Micro Fibre Cleaner Cloth for Glasses/Phones/Tablets — pack of 10 — Rs. 249, 4.4/5, 158 ratings
 
-Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec and 3 Dec 2026 and can change.
+65. Manual Chopper 900ML — 5 Blades, Speedy Hand Food Processor — Rs. 760, 4.9/5, 2,475 ratings
+66. Triangle / Square Hanging Light — Cube Pendant Lamp — Rs. 850, 4.8/5, 1,704 ratings
+67. WANTER 13 Pcs Makeup Brushes Set — Rs. 329, 4.7/5, 9,155 ratings
+68. Men's Leather Wallet — Multicolour PU Leather — Rs. 494, 4.8/5, 5,526 ratings
+
+Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec and 6 Dec 2026 and can change.
 Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold claim is made where it could not be verified.
 
 ## SEO
 
 - Title, meta description and headings target: best Daraz deals in Pakistan, Daraz deals under Rs 1,000, best wireless earbuds on Daraz, Daraz skin care deals.
-- Structured data: ItemList (64 products) + FAQPage.
-- `robots.txt` allows all crawlers and points to `sitemap.xml` (updated 3 Dec 2026).
+- Structured data: ItemList (68 products) + FAQPage.
+- `robots.txt` allows all crawlers and points to `sitemap.xml` (updated 6 Dec 2026).
 
 ## Affiliate disclosure
 
-Most "Buy on Daraz" links on the site are affiliate links. If you buy through them, the site owner may earn a small commission at no extra cost to you. Products added 3 Dec 2026 currently link directly to Daraz while their affiliate links are converted.
+Most "Buy on Daraz" links on the site are affiliate links. If you buy through them, the site owner may earn a small commission at no extra cost to you. Products added 3 Dec 2026 currently link directly to Daraz while their affiliate links are converted. Products added 6 Dec 2026 also link directly to Daraz for now, pending conversion.
