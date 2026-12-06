@@ -1,10 +1,10 @@
 # Ahmad's Deals — Daraz Finds in Pakistan
 
-A free GitHub Pages showroom with 68 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
+A free GitHub Pages showroom with 86 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
 
 **Live site:** https://ahmadlashari55.github.io/daraz-deals/
 
-## Products (first 18 checked 29 Nov 2026, 9 more checked 2 Dec 2026, 37 more checked 3 Dec 2026, 4 more checked 6 Dec 2026)
+## Products (first 18 checked 29 Nov 2026, 9 more checked 2 Dec 2026, 37 more checked 3 Dec 2026, 22 more checked 6 Dec 2026)
 
 1. M10 / M04 TWS Wireless Bluetooth Earbuds V5.0 — Rs. 632, 4.7/5, 2,156 ratings
 2. Electric Kettle, Stainless Steel, 2.0 Ltr, 1500W — Rs. 1,088, 4.8/5, 465 ratings, 42 sold shown
@@ -78,15 +78,34 @@ A free GitHub Pages showroom with 68 hand-checked Daraz products — best Daraz 
 67. WANTER 13 Pcs Makeup Brushes Set — Rs. 329, 4.7/5, 9,155 ratings
 68. Men's Leather Wallet — Multicolour PU Leather — Rs. 494, 4.8/5, 5,526 ratings
 
+69. GT7 Pro Smartwatch 2026 Edition — Bluetooth Calling, Full Metal Body — Rs. 1,744, 4.8/5, 103 ratings, 15 sold shown
+70. MT Smart Watch T900 — Ultra Big Screen, 2.09-inch Display — Rs. 1,750, 4.5/5, 1,435 ratings
+71. 24-in-1 Precision Screwdriver Set — Magnetic Tips, 360° Rotating Cap — Rs. 575, 4.7/5, 2,372 ratings
+72. Car Headrest Pillows (Pack of 2, ZEXT) — Velvet Neck-Rest Pillows — Rs. 625, 4.9/5, 601 ratings
+73. Best-Quality 4mm Yoga Mat — Non-Slip Exercise Mat — Rs. 649, 4.8/5, 3,288 ratings
+74. Beddy's Studio Soft Velvet Kids Prayer Mat (Janamaz) — 40 × 60 cm — Rs. 349, 4.6/5, 1,477 ratings
+75. 24-inch 3D Wooden Wall Clock — DIY Design, Quartz — Rs. 245, 4.8/5, 1,353 ratings
+76. Mini Handheld Fan — Rechargeable, USB, Adjustable Speed — Rs. 999, 4.6/5, 636 ratings
+77. 800W Ceramic Space Heater — 2 Power Levels, Knob Switch — Rs. 2,699, 4.5/5, 3,272 ratings
+78. Samsung 25W PD USB-C Fast Charger Adapter — Master Copy — Rs. 550, 4.4/5, 8 ratings
+79. Samsung 25W Fast Charger with Type-C Cable — PD Wall Adapter — Rs. 499, 4.6/5, 345 ratings
+80. ZORO 25W Super Fast Wall Charger — Dual-Port USB-A + USB-C — Rs. 899, no ratings yet
+81. Coffee Beater — Electric Milk Frother, Battery Operated — Rs. 319, no ratings yet
+82. Electric Milk Frother — Coffee Beater, Type-C Rechargeable, 3 Speed — Rs. 499, no ratings yet
+83. Coffee Beater — Electric Whisk Mixer, Milk Frother (AshMart) — Rs. 449, no ratings yet
+84. Premium Polo Horse Embroidery Phone Case — iPhone 11–18 — Rs. 559, 5.0/5, 1 ratings
+85. KZDOO Air Skin Case — 0.3mm Ultra-Slim, iPhone 12–18 — Rs. 799, 5.0/5, 1 ratings
+86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 999, 4.5/5, 17 ratings
+
 Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec and 6 Dec 2026 and can change.
 Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold claim is made where it could not be verified.
 
 ## SEO
 
 - Title, meta description and headings target: best Daraz deals in Pakistan, Daraz deals under Rs 1,000, best wireless earbuds on Daraz, Daraz skin care deals.
-- Structured data: ItemList (68 products) + FAQPage.
+- Structured data: ItemList (86 products) + FAQPage.
 - `robots.txt` allows all crawlers and points to `sitemap.xml` (updated 6 Dec 2026).
 
 ## Affiliate disclosure
 
-Most "Buy on Daraz" links on the site are affiliate links. If you buy through them, the site owner may earn a small commission at no extra cost to you. Products added 3 Dec 2026 currently link directly to Daraz while their affiliate links are converted. Products added 6 Dec 2026 also link directly to Daraz for now, pending conversion.
+All 86 "Buy on Daraz" links on the site are affiliate links (64 converted 4 Dec 2026, 22 converted 6 Dec 2026). If you buy through them, the site owner may earn a small commission at no extra cost to you.
