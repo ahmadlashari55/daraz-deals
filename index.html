@@ -1903,6 +1903,12 @@ section.box { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; 
 footer { background: #111827; color: #d1d5db; padding: 26px 20px; font-size: 14px; }
 footer a { color: #fff; }
 @media (max-width: 600px) { header h1 { font-size: 26px; } }
+.search { margin: 18px 0 4px; }
+.search label { display: block; font-weight: 700; margin-bottom: 6px; }
+.search input[type="search"] { width: 100%; max-width: 560px; font-size: 16px; padding: 12px 14px; border: 2px solid #d1d5db; border-radius: 10px; background: #fff; }
+.search input[type="search"]:focus { outline: none; border-color: #0b5fff; }
+.search-count { margin: 8px 0 0; font-size: 14px; color: #4b5563; }
+.search-none { display: none; background: #fffbeb; border: 1px solid #fde68a; border-radius: 10px; padding: 12px 14px; margin-top: 14px; }
 </style>
 </head>
 <body>
@@ -1927,6 +1933,13 @@ footer a { color: #fff; }
 <main class="wrap">
   <h2>Today's picks</h2>
   <p class="lead">Tap “Buy on Daraz” to open the product on Daraz. All 88 links are affiliate links (64 converted 4 Dec 2026, 24 converted 6 Dec 2026) — if you buy through one I may earn a small commission, at no extra cost to you.</p>
+
+  <div class="search" role="search">
+    <label for="deal-search">Search all 88 deals</label>
+    <input type="search" id="deal-search" placeholder="Search 88 deals — try smartwatch, charger, yoga mat…" autocomplete="off">
+    <p class="search-count" id="search-count" aria-live="polite">88 deals — showing all</p>
+  </div>
+  <p class="search-none" id="search-none">No deals match — try another word, e.g. smartwatch, charger or yoga mat.</p>
 
   <section class="box">
     <h2 style="margin-top:0">Shop by Category</h2>
@@ -3291,6 +3304,38 @@ footer a { color: #fff; }
     <p class="small">All 88 “Buy on Daraz” links on this page are affiliate links (64 converted 4 Dec 2026, 24 converted 6 Dec 2026). If you buy through them, I may earn a small commission at no extra cost to you. Prices, discounts, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec, 6 Dec and 9 Dec 2026 and can change. Daraz did not show a lifetime “sold” count for most products above, so I have not claimed 1,000+ sold where I could not verify it — I have used the ratings count instead.</p>
   </section>
 </main>
+
+<script>
+(function () {
+  var input = document.getElementById('deal-search');
+  var count = document.getElementById('search-count');
+  var none = document.getElementById('search-none');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.grid .card'));
+  var total = cards.length;
+  function filter() {
+    var words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var shown = 0;
+    cards.forEach(function (card) {
+      var text = card.textContent.toLowerCase();
+      var match = words.every(function (w) { return text.indexOf(w) !== -1; });
+      card.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    if (words.length === 0) {
+      count.textContent = total + ' deals — showing all';
+      none.style.display = 'none';
+    } else if (shown === 0) {
+      count.textContent = '0 deals found';
+      none.style.display = 'block';
+    } else {
+      count.textContent = shown + (shown === 1 ? ' deal' : ' deals') + ' found';
+      none.style.display = 'none';
+    }
+  }
+  input.addEventListener('input', filter);
+  filter();
+})();
+</script>
 
 <footer>
   <div class="wrap">
