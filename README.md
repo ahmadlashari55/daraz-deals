@@ -89,15 +89,15 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 77. 800W Ceramic Space Heater — 2 Power Levels, Knob Switch — Rs. 2,699, 4.5/5, 3,272 ratings
 78. Samsung 25W PD USB-C Fast Charger Adapter — Master Copy — Rs. 550, 4.4/5, 8 ratings
 79. Samsung 25W Fast Charger with Type-C Cable — PD Wall Adapter — Rs. 499, 4.6/5, 345 ratings
-80. ZORO 25W Super Fast Wall Charger — Dual-Port USB-A + USB-C — Rs. 899, no ratings yet
+80. ZORO 25W Super Fast Wall Charger — Dual-Port USB-A + USB-C — Rs. 999, no ratings yet
 81. Coffee Beater — Electric Milk Frother, Battery Operated — Rs. 319, no ratings yet
 82. Electric Milk Frother — Coffee Beater, Type-C Rechargeable, 3 Speed — Rs. 499, no ratings yet
 83. Coffee Beater — Electric Whisk Mixer, Milk Frother (AshMart) — Rs. 449, no ratings yet
 84. Premium Polo Horse Embroidery Phone Case — iPhone 11–18 — Rs. 559, 5.0/5, 1 ratings
 85. KZDOO Air Skin Case — 0.3mm Ultra-Slim, iPhone 12–18 — Rs. 799, 5.0/5, 1 ratings
-86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 999, 4.5/5, 17 ratings
+86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 1,999 (50ml; 10ml Rs 699, 15ml Rs 999), 4.5/5, 17 ratings
 87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,597, 4.7/5, 147 ratings
-88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,799, 4.6/5, 1,808 ratings
+88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,849, 4.6/5, 1,811 ratings
 
 Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec and 6 Dec 2026 and can change.
 Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold claim is made where it could not be verified.
