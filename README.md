@@ -76,7 +76,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 65. Manual Chopper 900ML — 5 Blades, Speedy Hand Food Processor — Rs. 760, 4.9/5, 2,475 ratings
 66. Triangle / Square Hanging Light — Cube Pendant Lamp — Rs. 850, 4.8/5, 1,704 ratings
 67. WANTER 13 Pcs Makeup Brushes Set — Rs. 329, 4.7/5, 9,155 ratings
-68. Men's Leather Wallet — Multicolour PU Leather — Rs. 494, 4.8/5, 5,526 ratings
+68. Men's Leather Wallet — Multicolour PU Leather — Rs. 569, 4.8/5, 5,540 ratings
 
 69. GT7 Pro Smartwatch 2026 Edition — Bluetooth Calling, Full Metal Body — Rs. 1,744, 4.8/5, 103 ratings, 15 sold shown
 70. MT Smart Watch T900 — Ultra Big Screen, 2.09-inch Display — Rs. 1,750, 4.5/5, 1,435 ratings
