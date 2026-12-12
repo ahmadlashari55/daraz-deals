@@ -1,0 +1,27 @@
+# Ahmad's Deals — Daraz Deals in Pakistan
+
+> Ahmad's Deals is a hand-checked Daraz showroom for shoppers in Pakistan. It organizes 88 checked products by category and budget, with prices in Pakistani rupees, ratings, delivery notes, and short buying notes. It is an independent affiliate showroom, not Daraz itself and not a checkout.
+
+Prices, ratings, stock, vouchers, and delivery charges on the site are dated snapshots from when each product was checked. Daraz can change them at any time, so users should confirm the current price, variant, stock, delivery charge, and return terms on Daraz before ordering. Product links are affiliate links and may earn a commission at no extra cost to the buyer.
+
+## Start Here
+
+- [Ahmad's Deals home](https://ahmadlashari55.github.io/daraz-deals/): Browse and filter the full hand-checked Daraz showroom by category and budget.
+- [15 Best Gifts Under Rs 500 on Daraz](https://ahmadlashari55.github.io/daraz-deals/gifts-under-500.html): A dated shortlist of 15 gift ideas selected from products checked at Rs 500 or less, with delivery charged separately.
+- [Daraz 12.12 Sale 2026](https://ahmadlashari55.github.io/daraz-deals/daraz-12-12-sale-2026.html): Seasonal sale guide with hand-checked deal snapshots, voucher information, and brand-offer notes; confirm current terms on Daraz.
+
+## Product Categories
+
+- [Mobile Accessories](https://ahmadlashari55.github.io/daraz-deals/mobile-accessories/): Hand-checked earbuds, chargers, cables, cases, and other phone accessories with dated prices and ratings.
+- [Smartwatches](https://ahmadlashari55.github.io/daraz-deals/smartwatches/): Budget Daraz smartwatches with notes on calling, fitness tracking, display, and health features.
+- [Kitchen Gadgets](https://ahmadlashari55.github.io/daraz-deals/kitchen-gadgets/): Hand-checked kitchen appliances and tools such as kettles, choppers, hot plates, and coffee beaters.
+- [Home Decor](https://ahmadlashari55.github.io/daraz-deals/home-decor/): Home-decor picks including lighting and wall decorations, with dated prices and ratings.
+- [Grooming](https://ahmadlashari55.github.io/daraz-deals/grooming/): Personal-care and grooming products such as facewash, hair serum, gel, and brushes.
+- [Pet Supplies](https://ahmadlashari55.github.io/daraz-deals/pet-supplies/): Pet shampoo, food, collars, toys, and other checked pet supplies.
+
+## How to Use This Site
+
+- [About Ahmad's Deals](https://ahmadlashari55.github.io/daraz-deals/about.html): Explains who runs the showroom, how products are checked, and how affiliate links work.
+- [Contact](https://ahmadlashari55.github.io/daraz-deals/contact.html): Suggest a product or report an incorrect price.
+- [Privacy Policy](https://ahmadlashari55.github.io/daraz-deals/privacy.html): Explains accounts, cookies, tracking, product images, and affiliate-link handling.
+- [Terms and Disclaimer](https://ahmadlashari55.github.io/daraz-deals/terms.html): Explains dated price snapshots, affiliate disclosure, and the site's independence from Daraz.
