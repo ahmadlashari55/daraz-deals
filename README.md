@@ -14,7 +14,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 6. Silicone Gel Heel Protector Pads — Rs. 128, 4.8/5, 3,137 ratings
 7. Butterfly Long Ultra Big Saver Sanitary Pads, 32 Pcs — Rs. 762, 4.9/5, 1,722 ratings
 8. Men's Winter Zipper Tracksuit (Paris DTF Reflector Print) — Rs. 1,567, 4.6/5, 239 ratings
-9. Electric Stove Hot Plate, 1000W — Rs. 1,319, 4.8/5, 428 ratings, 19 sold shown
+9. Electric Stove Hot Plate, 1000W — Rs. 1,542, 4.8/5, 508 ratings, 5 sold shown (Flash Sale price Rs 1,469 on 14 Dec)
 10. Jenpharm Clarevo Salicylic Acid Facewash — Rs. 966, 4.9/5, 1,454 ratings, 54 sold shown
 11. Jenpharm Anagrow Hair Growth Foamy Serum 50ml — Rs. 1,405, 4.8/5, 2,178 ratings, 16 sold shown
 12. Bike Seat Cover for 70 / 125 / 100cc Pridor — Rs. 556, 4.8/5, 1,531 ratings
@@ -96,7 +96,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 84. Premium Polo Horse Embroidery Phone Case — iPhone 11–18 — Rs. 559, 5.0/5, 1 ratings
 85. KZDOO Air Skin Case — 0.3mm Ultra-Slim, iPhone 12–18 — Rs. 799, 5.0/5, 1 ratings
 86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 1,999 (50ml; 10ml Rs 699, 15ml Rs 999), 4.5/5, 17 ratings
-87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,597, 4.7/5, 147 ratings
+87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,479, 4.7/5, 148 ratings
 88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,849, 4.6/5, 1,811 ratings
 
 Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec and 6 Dec 2026 and can change.
