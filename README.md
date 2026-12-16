@@ -97,9 +97,9 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 85. KZDOO Air Skin Case — 0.3mm Ultra-Slim, iPhone 12–18 — Rs. 799, 5.0/5, 1 ratings
 86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 1,999 (50ml; 10ml Rs 699, 15ml Rs 999), 4.5/5, 17 ratings
 87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,479, 4.7/5, 148 ratings
-88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,849, 4.6/5, 1,811 ratings
+88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,763, 4.6/5, 1,814 ratings
 
-Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec and 6 Dec 2026 and can change.
+Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec, 6 Dec, 9 Dec, 14 Dec and 16 Dec 2026 and can change.
 Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold claim is made where it could not be verified.
 
 ## SEO
