@@ -85,7 +85,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 73. Best-Quality 4mm Yoga Mat — Non-Slip Exercise Mat — Rs. 649, 4.8/5, 3,288 ratings
 74. Beddy's Studio Soft Velvet Kids Prayer Mat (Janamaz) — 40 × 60 cm — Rs. 349, 4.6/5, 1,477 ratings
 75. 24-inch 3D Wooden Wall Clock — DIY Design, Quartz — Rs. 245, 4.8/5, 1,353 ratings
-76. Mini Handheld Fan — Rechargeable, USB, Adjustable Speed — Rs. 999, 4.6/5, 636 ratings
+76. Mini Handheld Fan — Rechargeable, USB, Adjustable Speed — Rs. 855, 4.6/5, 636 ratings
 77. 800W Ceramic Space Heater — 2 Power Levels, Knob Switch — Rs. 2,699, 4.5/5, 3,272 ratings
 78. Samsung 25W PD USB-C Fast Charger Adapter — Master Copy — Rs. 550, 4.4/5, 8 ratings
 79. Samsung 25W Fast Charger with Type-C Cable — PD Wall Adapter — Rs. 499, 4.6/5, 345 ratings
