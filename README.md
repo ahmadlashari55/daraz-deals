@@ -93,7 +93,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 81. Coffee Beater — Electric Milk Frother, Battery Operated — Rs. 319, no ratings yet
 82. Electric Milk Frother — Coffee Beater, Type-C Rechargeable, 3 Speed — Rs. 499, no ratings yet
 83. Coffee Beater — Electric Whisk Mixer, Milk Frother (AshMart) — Rs. 449, no ratings yet
-84. Premium Polo Horse Embroidery Phone Case — iPhone 11–18 — Rs. 559, 5.0/5, 1 ratings
+84. Premium Polo Horse Embroidery Phone Case — iPhone 11–18 — from Rs. 808, no ratings yet (relisted; checked 19 Dec 2026)
 85. KZDOO Air Skin Case — 0.3mm Ultra-Slim, iPhone 12–18 — Rs. 799, 5.0/5, 1 ratings
 86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 1,999 (50ml; 10ml Rs 699, 15ml Rs 999), 4.5/5, 17 ratings
 87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,479, 4.7/5, 148 ratings

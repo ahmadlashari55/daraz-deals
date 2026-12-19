@@ -100,3 +100,6 @@ Products 87-88 converted 6 Dec 2026 (Daraz Affiliate Link Converter, adsense.dar
 Plain URL -> converted link (6 Dec 2026):
 87. https://www.daraz.pk/products/dt900-ultra-smart-watch-dt900-ultra-watch-with-7-straps-gift-7-in-1-smart-watch-7in1-smart-watch-for-boys-ultra-7-in-1-strap-smart-watch-with-7-straps-smart-watch-7-in-1-smartwatch-ultra-8-watch-i914975804-s3963740394.html -> https://s.daraz.pk/s.2QLHk?cc
 88. https://www.daraz.pk/products/watch-9-max-smart-watch-men-women-series-8-bluetooth-call-nfc-wireless-charging-smartwatch-i458692048-s2172457253.html -> https://s.daraz.pk/s.2QLHp?cc
+
+--- 19 Dec 2026 — product 84 relisted ---
+Original listing i1986962691 dead; relisted as i1989745330 at Rs 808-849. Card link temporarily points to the direct product URL (https://www.daraz.pk/products/i1989745330.html) pending conversion via adsense.daraz.pk Link Convertor (Ahmad Lashari, Member ID 190252147). After conversion, swap the link in index.html + mobile-accessories/index.html (card button + JSON-LD offers.url) and restore the "All 88 / All 12 links are affiliate links" disclosures.
