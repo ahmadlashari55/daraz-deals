@@ -99,7 +99,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,479, 4.7/5, 148 ratings
 88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,763, 4.6/5, 1,814 ratings
 
-Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec, 6 Dec, 9 Dec, 14 Dec, 16 Dec and 18 Dec 2026 and can change.
+Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec, 6 Dec, 9 Dec, 14 Dec, 16 Dec, 18 Dec and 19 Dec 2026 and can change.
 Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold claim is made where it could not be verified.
 
 ## SEO
@@ -110,4 +110,4 @@ Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold 
 
 ## Affiliate disclosure
 
-All 88 "Buy on Daraz" links on the site are affiliate links (64 converted 4 Dec 2026, 24 converted 6 Dec 2026). If you buy through them, the site owner may earn a small commission at no extra cost to you.
+All 88 "Buy on Daraz" links on the site are affiliate links (64 converted 4 Dec 2026, 23 converted 6 Dec 2026, 1 converted 19 Dec 2026). If you buy through them, the site owner may earn a small commission at no extra cost to you.
