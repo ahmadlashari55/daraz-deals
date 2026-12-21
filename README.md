@@ -10,7 +10,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 2. Electric Kettle, Stainless Steel, 2.0 Ltr, 1500W — Rs. 1,088, 4.8/5, 465 ratings, 42 sold shown
 3. Dettol Soap Cool 160gm — Rs. 179, 4.9/5, 802 ratings
 4. JD Fitness Hex Dumbbells, 1kg–5kg (Single) — From Rs. 141, 4.9/5, 405 ratings
-5. Portable Electric Lint Remover — Rs. 1,676, 4.8/5, 1,137 ratings
+5. Portable Electric Lint Remover — Rs. 1,699 (Orange; Pink Rs. 1,999), 4.8/5, 1,195 ratings
 6. Silicone Gel Heel Protector Pads — Rs. 128, 4.8/5, 3,137 ratings
 7. Butterfly Long Ultra Big Saver Sanitary Pads, 32 Pcs — Rs. 762, 4.9/5, 1,722 ratings
 8. Men's Winter Zipper Tracksuit (Paris DTF Reflector Print) — Rs. 1,567, 4.6/5, 239 ratings
@@ -62,7 +62,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 52. Cute Rainbow Fish Highlighters — set of 6 — Rs. 495
 53. Universal Waterproof Motorcycle Cover 70/125 — Rs. 699, 4.6/5, 465 ratings
 54. Air Mini Humidifier — Colourful Egg, USB, aroma diffuser (room/car/office) — Rs. 540
-55. Purrfect Feast Pet Shampoo (Cat & Dog) 120ml — Rs. 167, 4.8/5, 8 ratings
+55. Purrfect Feast Pet Shampoo (Cat & Dog) 120ml — Rs. 172, 4.8/5, 9 ratings
 56. Pet Nosh Cat Food 400g (free collar) — Rs. 699, 4.7/5, 14 ratings
 57. Adjustable Collar & Leash — Rainbow Nylon, with bell (cat/puppy) — Rs. 389
 58. Automatic Rolling Ball Interactive Cat Toy (rechargeable) — Rs. 899, 4.7/5, 172 ratings
@@ -78,17 +78,17 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 67. WANTER 13 Pcs Makeup Brushes Set — Rs. 329, 4.7/5, 9,155 ratings
 68. Men's Leather Wallet — Multicolour PU Leather — Rs. 569, 4.8/5, 5,540 ratings
 
-69. GT7 Pro Smartwatch 2026 Edition — Bluetooth Calling, Full Metal Body — Rs. 1,744, 4.8/5, 103 ratings, 15 sold shown
-70. MT Smart Watch T900 — Ultra Big Screen, 2.09-inch Display — Rs. 1,750, 4.5/5, 1,435 ratings
-71. 24-in-1 Precision Screwdriver Set — Magnetic Tips, 360° Rotating Cap — Rs. 575, 4.7/5, 2,372 ratings
+69. GT7 Pro Smartwatch 2026 Edition — Bluetooth Calling, Full Metal Body — Rs. 1,773 (flash to ~25 Dec), 4.8/5, 115 ratings
+70. MT Smart Watch T900 — Ultra Big Screen, 2.09-inch Display — Rs. 1,750, 4.5/5, 1,454 ratings
+71. 24-in-1 Precision Screwdriver Set — Magnetic Tips, 360° Rotating Cap — Rs. 575, 4.7/5, 2,417 ratings
 72. Car Headrest Pillows (Pack of 2, ZEXT) — Velvet Neck-Rest Pillows — Rs. 625, 4.9/5, 601 ratings
 73. Best-Quality 4mm Yoga Mat — Non-Slip Exercise Mat — Rs. 649, 4.8/5, 3,288 ratings
 74. Beddy's Studio Soft Velvet Kids Prayer Mat (Janamaz) — 40 × 60 cm — Rs. 349, 4.6/5, 1,477 ratings
 75. 24-inch 3D Wooden Wall Clock — DIY Design, Quartz — Rs. 245, 4.8/5, 1,353 ratings
-76. Mini Handheld Fan — Rechargeable, USB, Adjustable Speed — Rs. 855, 4.6/5, 636 ratings
+76. Mini Handheld Fan — Rechargeable, USB, Adjustable Speed — Rs. 854 (flash to ~22 Dec), 4.6/5, 636 ratings
 77. 800W Ceramic Space Heater — 2 Power Levels, Knob Switch — Rs. 2,699, 4.5/5, 3,272 ratings
 78. Samsung 25W PD USB-C Fast Charger Adapter — Master Copy — Rs. 550, 4.4/5, 8 ratings
-79. Samsung 25W Fast Charger with Type-C Cable — PD Wall Adapter — Rs. 499, 4.6/5, 345 ratings
+79. Samsung 25W Fast Charger with Type-C Cable — PD Wall Adapter — Rs. 499, 4.6/5, 348 ratings
 80. ZORO 25W Super Fast Wall Charger — Dual-Port USB-A + USB-C — Rs. 999, no ratings yet
 81. Coffee Beater — Electric Milk Frother, Battery Operated — Rs. 319, no ratings yet
 82. Electric Milk Frother — Coffee Beater, Type-C Rechargeable, 3 Speed — Rs. 499, no ratings yet
@@ -96,8 +96,8 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 84. Premium Polo Horse Embroidery Phone Case — iPhone 11–18 — from Rs. 808, no ratings yet (relisted; checked 19 Dec 2026)
 85. KZDOO Air Skin Case — 0.3mm Ultra-Slim, iPhone 12–18 — Rs. 799, 5.0/5, 1 ratings
 86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 1,999 (50ml; 10ml Rs 699, 15ml Rs 999), 4.5/5, 17 ratings
-87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,479, 4.7/5, 148 ratings
-88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,763, 4.6/5, 1,814 ratings
+87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,597, 4.7/5, 148 ratings
+88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,849, 4.6/5, 1,820 ratings
 
 Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec, 6 Dec, 9 Dec, 14 Dec, 16 Dec, 18 Dec and 19 Dec 2026 and can change.
 Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold claim is made where it could not be verified.
