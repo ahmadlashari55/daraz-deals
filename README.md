@@ -12,7 +12,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 4. JD Fitness Hex Dumbbells, 1kg–5kg (Single) — From Rs. 141, 4.9/5, 405 ratings
 5. Portable Electric Lint Remover — Rs. 1,699 (Orange; Pink Rs. 1,999), 4.8/5, 1,195 ratings
 6. Silicone Gel Heel Protector Pads — Rs. 128, 4.8/5, 3,137 ratings
-7. Butterfly Long Ultra Big Saver Sanitary Pads, 32 Pcs — Rs. 762, 4.9/5, 1,722 ratings
+7. Butterfly Long Ultra Big Saver Sanitary Pads, 32 Pcs — Rs. 876 (flash price checked 23 Dec 2026, ending that night; regular list Rs. 880), 4.9/5, 1,843 ratings
 8. Men's Winter Zipper Tracksuit (Paris DTF Reflector Print) — Rs. 1,567, 4.6/5, 239 ratings
 9. Electric Stove Hot Plate, 1000W — Rs. 1,542, 4.8/5, 508 ratings, 5 sold shown (Flash Sale price Rs 1,469 on 14 Dec)
 10. Jenpharm Clarevo Salicylic Acid Facewash — Rs. 966, 4.9/5, 1,454 ratings, 54 sold shown
@@ -21,7 +21,7 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 13. Pond's Super Light Gel 50ml — Rs. 1,149, 4.8/5, 8,523 ratings
 14. Kids Winter Tracksuit (Sweatshirt & Pajama, Unisex) — Rs. 510, 4.8/5, 341 ratings, 51 sold shown
 15. Kids Nebulizer Machine (Portable Compressor Inhaler) — Rs. 898, 4.8/5, 1,140 ratings
-16. Jenpharm Meloryn Brightening Cream Capsules, 20 — Rs. 1,420, 4.8/5, 152 ratings
+16. Jenpharm Meloryn Brightening Cream Capsules, 20 — Rs. 1,420 last checked price, 4.8/5, 152 ratings; Daraz listing unavailable at 23 Dec 2026 check, buy button removed until a live listing is verified
 17. Zero Gravity Wireless Earbuds (Gaming, Quad Mic ENC) — Rs. 2,994, 4.8/5, 1,825 ratings, 37 sold shown, 1-year brand warranty
 18. Air Buds Pro 2nd Generation Wireless Earbuds — Rs. 657, 4.6/5, 222 ratings, 18 sold shown
 
@@ -110,4 +110,4 @@ Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold 
 
 ## Affiliate disclosure
 
-All 88 "Buy on Daraz" links on the site are affiliate links (64 converted 4 Dec 2026, 23 converted 6 Dec 2026, 1 converted 19 Dec 2026). If you buy through them, the site owner may earn a small commission at no extra cost to you.
+87 of the 88 products on the site have "Buy on Daraz" affiliate links (64 converted 4 Dec 2026, 23 converted 6 Dec 2026, 1 converted 19 Dec 2026); one product (Jenpharm Meloryn Capsules) currently has no buy button because its Daraz listing is unavailable (checked 23 Dec 2026). If you buy through them, the site owner may earn a small commission at no extra cost to you.
