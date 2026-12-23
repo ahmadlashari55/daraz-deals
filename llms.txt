@@ -8,6 +8,7 @@ Prices, ratings, stock, vouchers, and delivery charges on the site are dated sna
 
 - [Ahmad's Deals home](https://ahmadlashari55.github.io/daraz-deals/): Browse and filter the full hand-checked Daraz showroom by category and budget.
 - [15 Best Gifts Under Rs 500 on Daraz](https://ahmadlashari55.github.io/daraz-deals/gifts-under-500.html): A dated shortlist of 15 gift ideas selected from products checked at Rs 500 or less, with delivery charged separately.
+- [Daraz 1.1 Sale 2027 Guide](https://ahmadlashari55.github.io/daraz-deals/daraz-1-1-sale.html): Daraz 1.1 sale announced for 25 Dec 2026, 8 PM PKT to 3 Jan 2027, hot deals up to 60% off (rechecked on Daraz.pk 23 Dec 2026). Hand-checked deals are added only after live price checks during the sale; bank/voucher terms unverified until readable on Daraz.
 - [Daraz 12.12 Sale 2026 Archive](https://ahmadlashari55.github.io/daraz-deals/daraz-12-12-sale-2026.html): Sale ended 20 Dec 2026. Archive of hand-checked deal snapshots from the sale (11–20 Dec), voucher information, and brand-offer notes; confirm current prices and terms on Daraz.
 
 ## Product Categories
