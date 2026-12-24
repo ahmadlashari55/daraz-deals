@@ -39,7 +39,7 @@ A free GitHub Pages showroom with 98 hand-checked Daraz products — best Daraz 
 29. 240W Type-C to Type-C Cable with foldable phone stand — Rs. 699
 30. Type-C OTG Adapter, aluminium frame (USB-C to USB) — Rs. 185, 5.0/5, 1 ratings
 31. Multifunctional Desktop Metal Mobile/Tablet Holder, 360° — Rs. 339
-32. T800 Ultra 2 / T900 / W9 Ultra Smart Watch, BT calling — Rs. 1,148
+32. T800 Ultra 2 / T900 / W9 Ultra Smart Watch, BT calling — Rs. 1,499, 4.6/5, 174 ratings (listing replaced 24 Dec 2026 after the old one went out of stock; direct Daraz link, affiliate conversion pending)
 33. P9 Wireless Bluetooth Headphones with Mic, noise cancelling — Rs. 3,000
 34. S10 Mini Bluetooth Speaker, rechargeable, AUX/TF/USB — Rs. 699, 4.2/5, 5 ratings
 35. Men's Comfortable Joggers / Sports Sneakers (rubber sole) — Rs. 5,799
