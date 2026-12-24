@@ -1,6 +1,6 @@
 # Ahmad's Deals — Daraz Finds in Pakistan
 
-A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
+A free GitHub Pages showroom with 98 hand-checked Daraz products — best Daraz deals in Pakistan, with real prices in PKR, ratings, seller checks and honest notes.
 
 **Live site:** https://ahmadlashari55.github.io/daraz-deals/
 
@@ -98,16 +98,26 @@ A free GitHub Pages showroom with 88 hand-checked Daraz products — best Daraz 
 86. Janan Gold Perfume Impression 50ml — Same Fragrance as Original — Rs. 1,999 (50ml; 10ml Rs 699, 15ml Rs 999), 4.5/5, 17 ratings
 87. DT900 Ultra 7-in-1 Smart Watch — 7 Straps Gift Box — Rs. 1,597, 4.7/5, 148 ratings
 88. Watch 9 10 11 Max Smartwatch — Bluetooth Calling, Wireless Charging — Rs. 1,849, 4.6/5, 1,820 ratings
+89. Mini Artificial Plant with Pot — Pack of 4 (8 Pieces), Home & Office Decor — Rs. 346, 4.8/5, 7,798 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
+90. LCD Writing Tablet for Kids 6.5" — Erasable Drawing Pad with Stylus — Rs. 245, 4.6/5, 4,609 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
+91. Panda Folding Storage Box — Fabric Toy & Clothes Organizer (40×28×28 cm) — Rs. 229, 4.7/5, 1,788 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
+92. Pack of 12 Travel Shoe Storage Bags — Clear Window, Non-Woven with PVC — Rs. 489, 4.8/5, 2,738 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
+93. 26cm Ring Light with 7ft Aluminium Tripod & Mobile Holder — 3 Light Shades — Rs. 1,275, 4.5/5, 1,850 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
+94. Fridge Organizer Bins — Pack of 2, for Freezer, Countertop & Pantry — Rs. 1,020, 4.9/5, 1,608 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
+95. Shampoo Massager Brush — Silicone Scalp Scrubber for All Hair Types — Rs. 249, 4.8/5, 1,382 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
+96. Glass Oil Spray Bottle — Fine Mist Mister for Cooking, Baking & Air Fryer — Rs. 514, 4.7/5, 742 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
+97. Cat Grooming Brush — Removes Loose Hair & Tangles, White — Rs. 220, 4.7/5, 497 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
+98. Wooden Alphabet Puzzle Board — ABC Letters, Numbers & Shapes for Kids — Rs. 387, 4.7/5, 429 ratings (added 24 Dec 2026; direct Daraz link, affiliate conversion pending)
 
-Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec, 6 Dec, 9 Dec, 14 Dec, 16 Dec, 18 Dec and 19 Dec 2026 and can change.
+Prices, ratings and delivery charges were checked on Daraz on 29 Nov, 2 Dec, 3 Dec, 6 Dec, 9 Dec, 14 Dec, 16 Dec, 18 Dec, 19 Dec and 24 Dec 2026 and can change.
 Daraz did not show a lifetime "sold" count for most products, so no 1,000+ sold claim is made where it could not be verified.
 
 ## SEO
 
 - Title, meta description and headings target: best Daraz deals in Pakistan, Daraz deals under Rs 1,000, best wireless earbuds on Daraz, Daraz skin care deals.
-- Structured data: ItemList (88 products) + FAQPage.
+- Structured data: ItemList (98 products) + FAQPage.
 - `robots.txt` allows all crawlers and points to `sitemap.xml` (updated 6 Dec 2026).
 
 ## Affiliate disclosure
 
-87 of the 88 products on the site have "Buy on Daraz" affiliate links (64 converted 4 Dec 2026, 23 converted 6 Dec 2026, 1 converted 19 Dec 2026); one product (Jenpharm Meloryn Capsules) currently has no buy button because its Daraz listing is unavailable (checked 23 Dec 2026). If you buy through them, the site owner may earn a small commission at no extra cost to you.
+87 of the 98 products on the site have "Buy on Daraz" affiliate links (64 converted 4 Dec 2026, 23 converted 6 Dec 2026, 1 converted 19 Dec 2026); 10 products added on 24 Dec 2026 have direct Daraz links for now (affiliate conversion pending), and one product (Jenpharm Meloryn Capsules) currently has no buy button because its Daraz listing is unavailable (checked 23 Dec 2026). If you buy through an affiliate link, the site owner may earn a small commission at no extra cost to you.

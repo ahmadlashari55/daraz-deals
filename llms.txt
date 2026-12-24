@@ -1,8 +1,8 @@
 # Ahmad's Deals — Daraz Deals in Pakistan
 
-> Ahmad's Deals is a hand-checked Daraz showroom for shoppers in Pakistan. It organizes 88 checked products by category and budget, with prices in Pakistani rupees, ratings, delivery notes, and short buying notes. It is an independent affiliate showroom, not Daraz itself and not a checkout.
+> Ahmad's Deals is a hand-checked Daraz showroom for shoppers in Pakistan. It organizes 98 checked products by category and budget, with prices in Pakistani rupees, ratings, delivery notes, and short buying notes. It is an independent affiliate showroom, not Daraz itself and not a checkout.
 
-Prices, ratings, stock, vouchers, and delivery charges on the site are dated snapshots from when each product was checked. Daraz can change them at any time, so users should confirm the current price, variant, stock, delivery charge, and return terms on Daraz before ordering. Product links are affiliate links and may earn a commission at no extra cost to the buyer.
+Prices, ratings, stock, vouchers, and delivery charges on the site are dated snapshots from when each product was checked. Daraz can change them at any time, so users should confirm the current price, variant, stock, delivery charge, and return terms on Daraz before ordering. Most product links are affiliate links and may earn a commission at no extra cost to the buyer (87 of 98 as of 24 Dec 2026; 10 newly added products have direct Daraz links while affiliate conversion is pending, and one product has no buy button while its listing is unavailable).
 
 ## Start Here
 
